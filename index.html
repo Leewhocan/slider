@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#131313" />
+    <meta
+      name="description"
+      content="An accessible, dependency-free project slider built with vanilla JavaScript."
+    />
+    <title>Completed projects — slider</title>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="./assets/images/Rostov-on-Don-Admiral.webp"
+      as="image"
+      type="image/webp"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <!-- Copy this section together with styles.css, script.js and the assets folder to reuse the slider. -->
+      <section
+        class="projects-slider"
+        aria-labelledby="projects-slider-title"
+        aria-roledescription="carousel"
+        data-projects-slider
+      >
+        <div class="projects-slider__inner">
+          <header class="projects-slider__intro">
+            <div class="projects-slider__heading-wrap">
+              <h1 class="projects-slider__heading" id="projects-slider-title">
+                Completed <br /><span>projects</span>
+              </h1>
+              <span class="projects-slider__heading-line" aria-hidden="true"></span>
+            </div>
+
+            <p class="projects-slider__lead">
+              <span class="projects-slider__lead-line"
+                >Only a small part of the work performed by our company is presented</span
+              >
+              <span class="projects-slider__lead-line"
+                >on the site. For 14 years on in the construction</span
+              >
+              <span class="projects-slider__lead-line"
+                >market we have made happy more than 1000 families</span
+              >
+            </p>
+          </header>
+
+          <div class="projects-slider__gallery">
+            <div
+              class="project-tabs"
+              role="group"
+              aria-label="Choose a project"
+              data-slider-tabs
+            ></div>
+
+            <div
+              class="project-stage"
+              id="project-stage"
+              role="group"
+              aria-label="Project photo"
+              data-slider-stage
+            ></div>
+          </div>
+
+          <dl class="project-facts" aria-label="Project details">
+            <div class="project-facts__item">
+              <dt class="project-facts__label">City:</dt>
+              <dd class="project-facts__value" data-slide-field="city"></dd>
+            </div>
+            <div class="project-facts__item">
+              <dt class="project-facts__label">Apartment area:</dt>
+              <dd class="project-facts__value" data-slide-field="area"></dd>
+            </div>
+            <div class="project-facts__item">
+              <dt class="project-facts__label">Repair time:</dt>
+              <dd class="project-facts__value" data-slide-field="time"></dd>
+            </div>
+            <div class="project-facts__item">
+              <dt class="project-facts__label">Repair cost:</dt>
+              <dd class="project-facts__value" data-slide-field="cost"></dd>
+            </div>
+          </dl>
+
+          <div class="slider-nav" role="group" aria-label="Slide navigation">
+            <button
+              class="slider-nav__arrow slider-nav__arrow--prev"
+              type="button"
+              aria-label="Previous project"
+              data-slider-prev
+            >
+              <svg
+                class="slider-nav__icon"
+                width="42"
+                height="14"
+                viewBox="0 0 42 14"
+                fill="none"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M6.638 13.276L0 6.638 6.638 0l.948.948-5.69 5.69 5.69 5.69-.948.948z"
+                  fill="currentColor"
+                />
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M.948 5.968h40.508v1.34H.948v-1.34z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+
+            <div
+              class="slider-nav__dots"
+              role="group"
+              aria-label="Choose a slide"
+              data-slider-dots
+            ></div>
+
+            <button
+              class="slider-nav__arrow slider-nav__arrow--next"
+              type="button"
+              aria-label="Next project"
+              data-slider-next
+            >
+              <svg
+                class="slider-nav__icon"
+                width="42"
+                height="14"
+                viewBox="0 0 42 14"
+                fill="none"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M35.045 0l6.638 6.638-6.638 6.638-.948-.948 5.691-5.69-5.69-5.69.947-.948z"
+                  fill="currentColor"
+                />
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M40.736 7.308H.227v-1.34h40.508v1.34z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <p class="visually-hidden" aria-live="polite" data-slider-status></p>
+      </section>
+    </main>
+  </body>
+</html>
